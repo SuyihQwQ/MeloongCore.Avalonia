@@ -1,7 +1,7 @@
 # 上游同步记录
 
 - 上游仓库：https://github.com/Meloong-Git/MeloongCore
-- 基线分支/提交：`master` / $(git rev-parse --short=12 upstream/master 2>/dev/null || git rev-parse --short=12 master)
+- 基线分支/提交：`pcl-dev` / `1734236`
 - 本 fork 默认开发分支：`avalonia`（基于 `upstream/pcl-dev`）
 
 ## 本 fork 的本地修改（相对上游）
@@ -14,7 +14,7 @@
 
 ## 同步检查清单
 
-1. `git fetch upstream && git log --oneline upstream/master..avalonia` 检查冲突风险；
-2. 合并/摘取上游改动后 `dotnet build Shared/MeloongCore.csproj`；
+1. `git fetch upstream && git log --oneline upstream/pcl-dev..avalonia` 检查冲突风险；
+2. 合并/摘取上游改动后 `dotnet build Shared/MeloongCore.Shared.csproj`；
 3. 回到 PCL.Avalonia 更新子模块并跑全量 `dotnet test`；
 4. 更新本文件的基线提交与修改说明。
