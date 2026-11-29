@@ -63,6 +63,10 @@ git merge upstream/pcl-dev      # 或 cherry-pick 需要的提交
 dotnet build Shared/MeloongCore.Shared.csproj
 ```
 
+> 不要在 GitHub 网页对 `avalonia` 分支点「Sync fork」：上游没有同名分支，GitHub 会退化成把
+> `master` 合并进来（`master` 与 `pcl-dev` 已分叉，会带进 WPF / net48 的内容）。
+> 需要网页同步时，把 fork 的默认分支改成 `pcl-dev` 并在该分支上同步，详见 `UPSTREAM.md`。
+
 合并后：
 
 1. 更新 `UPSTREAM.md` 里的基线提交与修改说明；
